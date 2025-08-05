@@ -1,0 +1,12 @@
+[package]
+name = "blood_donation"
+version = "1.0.0"
+authors = []
+
+[addresses]
+blood_donation = "b1c5a5bbd4086aa20e6235766565f8abdf6c37369c3f40b54106c2647a811d32"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "main" }
+
+[dev-dependencies]
